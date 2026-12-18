@@ -1,3 +1,3 @@
 ## Contact
 
-Contact us vis email.
+Contact us via email.
